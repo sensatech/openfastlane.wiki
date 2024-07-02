@@ -26,6 +26,9 @@ Wenn andere eine Person a) exakt den gleichen Namen und das Geburtsdatum oder b)
 1. Zuerst muss der Anspruchsgrund ausgewählt werden, dann wird das spezifische Formular geladen
 2. Der Grund sollte nach dem Speichern nicht mehr angepasst werden! Auch während dem Bearbeiten, geht bei einem Wechsel das Formularfeld ungespeichert verloren
 
+
+![grafik](https://github.com/sensatech/openfastlane/assets/628741/46b1d0ac-b4a2-4769-92ce-2aa1b88d28b9)
+
 # Mobile Scanner
 
 ## Starten
@@ -33,10 +36,6 @@ Wenn andere eine Person a) exakt den gleichen Namen und das Geburtsdatum oder b)
 ![grafik](https://github.com/sensatech/openfastlane/assets/628741/29f52583-2c00-4fc6-ae11-d0f5a0d01a8e)
 
 ![grafik](https://github.com/sensatech/openfastlane/assets/628741/59b152de-c47a-4f78-9b1c-37e00325c70f)
-
-
-
-![grafik](https://github.com/sensatech/openfastlane/assets/628741/46b1d0ac-b4a2-4769-92ce-2aa1b88d28b9)
 
 ![grafik](https://github.com/sensatech/openfastlane/assets/628741/f408fd09-ca67-4646-8e6a-1783473e5f98)
 
