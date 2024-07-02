@@ -1,1 +1,3 @@
-Welcome to the openfastlane wiki!
+= Manuals
+
+[[Manual-DE]]
