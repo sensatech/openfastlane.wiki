@@ -1,3 +1,3 @@
-= Manuals
+# Manuals
 
-[[Manual-DE]]
+* [[Manual-DE]]
